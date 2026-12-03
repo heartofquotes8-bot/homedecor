@@ -2261,3 +2261,6 @@
 [2026-12-03 13:24:13] [INFO] Topic selected: 10 Minimalist Bedroom Ideas for a Calming Space
 [2026-12-03 13:24:13] [CRITICAL] Critical error in run_single_post: Groq API Error 404: {"error":{"message":"The model `llama-3.3-70b-versatile` does not exist or you do not have access to it.","type":"invalid_request_error","code":"model_not_found"}}
 
+[2026-12-03 17:20:21] [INFO] Topic selected: How to Decorate a Small Living Room to Look Bigger
+[2026-12-03 17:20:21] [CRITICAL] Critical error in run_single_post: Groq API Error 404: {"error":{"message":"The model `llama-3.3-70b-versatile` does not exist or you do not have access to it.","type":"invalid_request_error","code":"model_not_found"}}
+
