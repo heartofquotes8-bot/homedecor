@@ -2330,3 +2330,6 @@
 [2026-12-08 14:18:33] [INFO] Topic selected: how to create the perfect gallery wall
 [2026-12-08 14:18:33] [CRITICAL] Critical error in run_single_post: Groq API Error 404: {"error":{"message":"The model `llama-3.3-70b-versatile` does not exist or you do not have access to it.","type":"invalid_request_error","code":"model_not_found"}}
 
+[2026-12-08 19:34:34] [INFO] Topic selected: 5 budget-friendly bathroom makeover ideas
+[2026-12-08 19:34:34] [CRITICAL] Critical error in run_single_post: Groq API Error 404: {"error":{"message":"The model `llama-3.3-70b-versatile` does not exist or you do not have access to it.","type":"invalid_request_error","code":"model_not_found"}}
+
