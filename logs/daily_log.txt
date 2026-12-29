@@ -2642,3 +2642,6 @@
 [2026-12-29 02:25:17] [INFO] Topic selected: Best Indoor Plants for Modern Home Decor
 [2026-12-29 02:25:17] [CRITICAL] Critical error in run_single_post: Groq API Error 404: {"error":{"message":"The model `llama-3.3-70b-versatile` does not exist or you do not have access to it.","type":"invalid_request_error","code":"model_not_found"}}
 
+[2026-12-29 10:51:59] [INFO] Topic selected: best indoor plants for modern home decor
+[2026-12-29 10:51:59] [CRITICAL] Critical error in run_single_post: Groq API Error 404: {"error":{"message":"The model `llama-3.3-70b-versatile` does not exist or you do not have access to it.","type":"invalid_request_error","code":"model_not_found"}}
+
