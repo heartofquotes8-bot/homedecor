@@ -2684,3 +2684,6 @@
 [2027-01-01 00:37:24] [INFO] Topic selected: How to Decorate a Small Living Room to Look Bigger
 [2027-01-01 00:37:24] [CRITICAL] Critical error in run_single_post: Groq API Error 404: {"error":{"message":"The model `llama-3.3-70b-versatile` does not exist or you do not have access to it.","type":"invalid_request_error","code":"model_not_found"}}
 
+[2027-01-01 10:57:54] [INFO] Topic selected: cozy boho living room decor inspiration
+[2027-01-01 10:57:54] [CRITICAL] Critical error in run_single_post: Groq API Error 404: {"error":{"message":"The model `llama-3.3-70b-versatile` does not exist or you do not have access to it.","type":"invalid_request_error","code":"model_not_found"}}
+
