@@ -2693,3 +2693,6 @@
 [2027-01-01 18:52:01] [INFO] Topic selected: Creating a Cozy Reading Nook in a Small Space
 [2027-01-01 18:52:01] [CRITICAL] Critical error in run_single_post: Groq API Error 404: {"error":{"message":"The model `llama-3.3-70b-versatile` does not exist or you do not have access to it.","type":"invalid_request_error","code":"model_not_found"}}
 
+[2027-01-01 21:43:15] [INFO] Topic selected: How to Decorate a Small Living Room to Look Bigger
+[2027-01-01 21:43:15] [CRITICAL] Critical error in run_single_post: Groq API Error 404: {"error":{"message":"The model `llama-3.3-70b-versatile` does not exist or you do not have access to it.","type":"invalid_request_error","code":"model_not_found"}}
+
